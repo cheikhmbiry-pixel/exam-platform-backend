@@ -1,0 +1,8 @@
+{
+  "name": "exam-platform-backend",
+  "version": "1.0.0",
+  "description": "خادم التحقق من أكواد التفعيل - بدون أي مكتبات خارجية",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
